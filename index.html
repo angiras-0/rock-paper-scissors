@@ -7,11 +7,28 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./src/assets/favicon_io/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./src/assets/favicon_io/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="./src/assets/favicon_io/favicon-16x16.png">
+
+  <link rel="stylesheet" href="./src/style.css">
   
   <title>rock-paper-scissors</title>
 </head>
 
 <body>
+  <div class="bg-slate-900 h-dvh flex flex-col items-center justify-center">
+    <span id="instruction" class="bg-yellow-500 p-3 mb-5 font-bold rounded-2xl text- w-77.5">First to reach 5 points is the winner!</span>
+    <div class="grid grid-cols-3">
+      <button class="bg-yellow-500 p-3 m-1 font-bold rounded-sm text-xl" id="rock-btn">Rock</button>
+      <button class="bg-yellow-500 p-3 m-1 font-bold rounded-sm text-xl" id="paper-btn">Paper</button>
+      <button class="bg-yellow-500 p-3 m-1 font-bold rounded-sm text-xl" id="scissors-btn">Scissors</button>
+    </div>
+  
+    <div class="bg-yellow-500 p-3 mt-5 font-bold rounded-2xl text-xl w-77.5">
+      <p id="score"></p>
+      <p id="result">Choose above options to start</p>
+    </div>
+    <button class="bg-yellow-500 p-3 mt-2 font-bold rounded-sm text-xl hidden" id="again">Play again!</button>
+  </div>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 
